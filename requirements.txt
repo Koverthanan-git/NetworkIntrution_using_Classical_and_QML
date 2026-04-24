@@ -1,0 +1,23 @@
+# === DDoS Detection: Classical vs Quantum ML ===
+# Core
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7
+seaborn>=0.12
+
+# Classical ML
+scikit-learn>=1.3
+joblib>=1.3
+
+# Deep Learning (PyTorch)
+torch>=2.0
+
+# Quantum Computing
+qiskit>=1.0
+qiskit-aer>=0.13
+qiskit-machine-learning>=0.7
+qiskit-algorithms>=0.3
+qiskit-ibm-runtime>=0.20
+
+# Utilities
+scipy>=1.10
